@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hi, I'm Mushaf 👋
 
-<!--
-**musafkhan100-ops/musafkhan100-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student at IMSciences Peshawar, currently in my 4th semester. I'm into AI/ML, backend development, and building things that actually solve a problem — not just toy projects.
 
-Here are some ideas to get you started:
+- 🎓 BS Computer Software Engineering @ IMSciences Peshawar (2024–2028)
+- 🌱 Currently learning: Python for data & ML (NumPy, Pandas, Scikit-learn)
+- 🛠️ Comfortable with: C/C++, Python, MySQL, Flask, SQLAlchemy, Git
+- 📌 Coursework: Data Structures & Algorithms, Database Systems, Computer Architecture, Statistics
+- 🎯 Goal: become an excellent graduate with a strong portfolio and solid AI/ML foundation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Projects
+
+**[Inventory & Sales Management System](https://github.com/musafkhan100-ops/inventory-sales-management)**
+A full-stack inventory and sales tracking app built with Flask, SQLAlchemy, and MySQL, using a normalized (3NF) database schema across 7 tables. Built as a Database Lab project with a partner.
+
+---
+
+### 📫 Reach me
+
+- LinkedIn: [Mushaf Mashood](https://www.linkedin.com/in/mushaf-mashood-6312632a1/)
+- Based in Peshawar, Pakistan 🇵🇰
